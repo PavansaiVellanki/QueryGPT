@@ -1,0 +1,8 @@
+google-genai
+fastapi
+uvicorn
+python-dotenv
+mysql-connector-python
+falkordb
+sqlparse
+pydantic>=2.0
